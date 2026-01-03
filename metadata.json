@@ -1,0 +1,5 @@
+{
+  "name": "Synapse - Agentic Knowledge Refiner",
+  "description": "An Agentic AI dashboard demonstrating Semantic Information Condensation. It transforms raw, redundant data into high-density knowledge units using Gemini.",
+  "requestFramePermissions": []
+}
